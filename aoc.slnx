@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="aoc.2027/aoc.2027.csproj" />
+  <Project Path="aoc.common/aoc.common.csproj" />
+</Solution>
