@@ -1,12 +1,12 @@
 using aoc.common;
 
-namespace aoc._2027.Day1;
+namespace aoc._2027.Days.Day1;
 
 public sealed class Day1 : Day<IEnumerable<int>>
 {
     public Day1()
     {
-        var input = File.ReadAllLinesAsync("Day1/input.txt").GetAwaiter().GetResult();
+        var input = File.ReadAllLines("Days/Day1/input.txt");
         Input = input.Select(int.Parse);
     }
 
