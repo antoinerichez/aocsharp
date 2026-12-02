@@ -1,6 +1,6 @@
 ﻿namespace aoc.common;
 
-public abstract class Day<TInput>
+public abstract class Day<TInput> : IDay
 {
     public abstract TInput Input { get; init; }
 
